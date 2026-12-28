@@ -1,0 +1,47 @@
+# The closed set-up: only the product can reach the model server.
+name: request-desk
+
+services:
+  model:
+    image: ollama/ollama:0.40.26@sha256:668c3d617fb5909328accbb74eb435e2fde5573a6b8227636c6d90fa0abf52b5
+    environment:
+      OLLAMA_NO_CLOUD: "1"            # no cloud models, no web search
+      OLLAMA_KEEP_ALIVE: "-1"         # keep the model in memory
+      OLLAMA_CONTEXT_LENGTH: "2048"   # room for one request and its reply
+      OLLAMA_NUM_PARALLEL: "1"        # one reply at a time
+      OLLAMA_MAX_LOADED_MODELS: "1"   # the server does not know the limit below
+      OLLAMA_MAX_QUEUE: "8"           # the ninth in the queue is refused
+    volumes:
+      - models:/root/.ollama
+    networks: [inside]
+    mem_limit: 5g
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+
+  desk:
+    image: python:3.13-slim
+    working_dir: /app
+    command: python -m desk.serve
+    environment:
+      MODEL_URL: http://model:11434
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - .:/app:ro
+    ports:
+      - "127.0.0.1:8088:8080"
+    networks: [inside, outside]
+    depends_on:
+      model:
+        condition: service_healthy
+
+networks:
+  inside:
+    internal: true    # no way out to the internet, and no way in
+  outside:
+
+volumes:
+  models:

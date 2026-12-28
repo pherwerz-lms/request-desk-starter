@@ -1,0 +1,7 @@
+# For downloading models and for tests from your own computer. Use it together with compose.yaml:
+#   docker compose -f compose.yaml -f compose.open.yaml up -d --wait model
+services:
+  model:
+    networks: [inside, outside]
+    ports:
+      - "127.0.0.1:11435:11434"

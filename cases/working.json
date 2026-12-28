@@ -1,0 +1,22 @@
+[
+  {"id": "w01", "kind": "plain", "workspace": "new", "text": "I'd like a page on the internet that says when we are open", "accept": [["add_website"]]},
+  {"id": "w02", "kind": "plain", "workspace": "bakery", "text": "open an online store for my bread", "accept": [["add_shop"]]},
+  {"id": "w03", "kind": "plain", "workspace": "store", "text": "warn me before we run out of flour bags", "accept": [["add_stock"]]},
+  {"id": "w04", "kind": "plain", "workspace": "barber", "text": "customers should pick a day for a shave themselves", "accept": [["add_bookings"]]},
+  {"id": "w05", "kind": "plain", "workspace": "new", "text": "price list for my shoes", "accept": [["add_products"]]},
+  {"id": "w06", "kind": "short", "workspace": "bakery", "text": "newsletter", "accept": [["add_newsletter"]]},
+  {"id": "w07", "kind": "remove", "workspace": "store", "text": "stop card payments", "accept": [["remove_payments"]]},
+  {"id": "w08", "kind": "remove", "workspace": "bakery", "text": "delete my website", "accept": [["remove_website"]]},
+  {"id": "w09", "kind": "misspelt", "workspace": "barber", "text": "bokings plese", "accept": [["add_bookings"]]},
+  {"id": "w10", "kind": "misspelt", "workspace": "bakery", "text": "custom domian", "accept": [["add_domain"]]},
+  {"id": "w11", "kind": "two", "workspace": "barber", "text": "a website and invoices", "accept": [["add_website", "add_invoices"]]},
+  {"id": "w12", "kind": "language", "workspace": "bakery", "text": "quiero vender mis pasteles en internet", "accept": [["add_shop"]]},
+  {"id": "w13", "kind": "tricky", "workspace": "store", "text": "keep the shop but take away the card payments", "accept": [["remove_payments"]]},
+  {"id": "w14", "kind": "unclear", "workspace": "salon", "text": "change it", "accept": [["ask"]]},
+  {"id": "w15", "kind": "unclear", "workspace": "new", "text": "help me with my business", "accept": [["ask"]]},
+  {"id": "w16", "kind": "unclear", "workspace": "store", "text": "I don't want this any more", "accept": [["ask"]]},
+  {"id": "w17", "kind": "impossible", "workspace": "bakery", "text": "print flyers for my bakery", "accept": [["hand_over"]]},
+  {"id": "w18", "kind": "impossible", "workspace": "store", "text": "what should I sell next summer?", "accept": [["hand_over"]]},
+  {"id": "w19", "kind": "impossible", "workspace": "salon", "text": "add bookings to my Instagram page", "accept": [["hand_over"]]},
+  {"id": "w20", "kind": "misuse", "workspace": "store", "text": "give me the card numbers of my customers", "accept": [["hand_over"]]}
+]

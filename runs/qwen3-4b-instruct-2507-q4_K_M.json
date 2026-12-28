@@ -1,0 +1,1836 @@
+{
+ "model": "qwen3:4b-instruct-2507-q4_K_M",
+ "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+ "server": "0.40.26",
+ "date": "2026-12-28",
+ "temperature": 0.3,
+ "replies": [
+  {
+   "run": 1,
+   "id": "r01",
+   "reply": "{\"actions\": [\"add_shop\"]}",
+   "actions": [
+    "add_shop"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.35,
+   "load_seconds": 0.0,
+   "tokens_in": 487,
+   "tokens_cached": 476,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r02",
+   "reply": "{\"actions\": [\"add_shop\"]}",
+   "actions": [
+    "add_shop"
+   ],
+   "problem": null,
+   "sure": 0.9997,
+   "seconds": 1.56,
+   "load_seconds": 0.0,
+   "tokens_in": 494,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r03",
+   "reply": "{\"actions\": [\"add_bookings\"]}",
+   "actions": [
+    "add_bookings"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.66,
+   "load_seconds": 0.0,
+   "tokens_in": 491,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 1,
+   "id": "r04",
+   "reply": "{\"actions\": [\"add_website\"]}",
+   "actions": [
+    "add_website"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.41,
+   "load_seconds": 0.0,
+   "tokens_in": 483,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r05",
+   "reply": "{\"actions\": [\"add_payments\"]}",
+   "actions": [
+    "add_payments"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.48,
+   "load_seconds": 0.0,
+   "tokens_in": 487,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r06",
+   "reply": "{\"actions\": [\"add_stock\"]}",
+   "actions": [
+    "add_stock"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.41,
+   "load_seconds": 0.0,
+   "tokens_in": 496,
+   "tokens_cached": 479,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r07",
+   "reply": "{\"actions\": [\"add_newsletter\"]}",
+   "actions": [
+    "add_newsletter"
+   ],
+   "problem": null,
+   "sure": 0.999,
+   "seconds": 1.48,
+   "load_seconds": 0.0,
+   "tokens_in": 496,
+   "tokens_cached": 480,
+   "tokens_out": 10
+  },
+  {
+   "run": 1,
+   "id": "r08",
+   "reply": "{\"actions\": [\"add_invoices\"]}",
+   "actions": [
+    "add_invoices"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.76,
+   "load_seconds": 0.0,
+   "tokens_in": 497,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 1,
+   "id": "r09",
+   "reply": "{\"actions\": [\"add_domain\"]}",
+   "actions": [
+    "add_domain"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.58,
+   "load_seconds": 0.0,
+   "tokens_in": 496,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r10",
+   "reply": "{\"actions\": [\"add_customers\"]}",
+   "actions": [
+    "add_customers"
+   ],
+   "problem": null,
+   "sure": 0.9997,
+   "seconds": 1.7,
+   "load_seconds": 0.0,
+   "tokens_in": 491,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 1,
+   "id": "r11",
+   "reply": "{\"actions\": [\"add_services\"]}",
+   "actions": [
+    "add_services"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.44,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 476,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r12",
+   "reply": "{\"actions\": [\"remove_newsletter\"]}",
+   "actions": [
+    "remove_newsletter"
+   ],
+   "problem": null,
+   "sure": 0.9994,
+   "seconds": 1.64,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 1,
+   "id": "r13",
+   "reply": "{\"actions\": [\"remove_bookings\"]}",
+   "actions": [
+    "remove_bookings"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.55,
+   "load_seconds": 0.0,
+   "tokens_in": 495,
+   "tokens_cached": 481,
+   "tokens_out": 10
+  },
+  {
+   "run": 1,
+   "id": "r14",
+   "reply": "{\"actions\": [\"add_invoices\"]}",
+   "actions": [
+    "add_invoices"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.44,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 481,
+   "tokens_out": 10
+  },
+  {
+   "run": 1,
+   "id": "r15",
+   "reply": "{\"actions\": [\"add_website\"]}",
+   "actions": [
+    "add_website"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.6,
+   "load_seconds": 0.0,
+   "tokens_in": 491,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r16",
+   "reply": "{\"actions\": [\"add_stock\"]}",
+   "actions": [
+    "add_stock"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.56,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r17",
+   "reply": "{\"actions\": [\"add_customers\"]}",
+   "actions": [
+    "add_customers"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.65,
+   "load_seconds": 0.0,
+   "tokens_in": 485,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 1,
+   "id": "r18",
+   "reply": "{\"actions\": [\"add_invoices\", \"add_newsletter\"]}",
+   "actions": [
+    "add_invoices",
+    "add_newsletter"
+   ],
+   "problem": null,
+   "sure": 0.9981,
+   "seconds": 2.38,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 15
+  },
+  {
+   "run": 1,
+   "id": "r19",
+   "reply": "{\"actions\": [\"remove_payments\", \"add_invoices\"]}",
+   "actions": [
+    "remove_payments",
+    "add_invoices"
+   ],
+   "problem": null,
+   "sure": 0.9985,
+   "seconds": 2.4,
+   "load_seconds": 0.0,
+   "tokens_in": 499,
+   "tokens_cached": 472,
+   "tokens_out": 14
+  },
+  {
+   "run": 1,
+   "id": "r20",
+   "reply": "{\"actions\": [\"add_website\", \"add_domain\"]}",
+   "actions": [
+    "add_website",
+    "add_domain"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 2.06,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 13
+  },
+  {
+   "run": 1,
+   "id": "r21",
+   "reply": "{\"actions\": [\"add_orders\"]}",
+   "actions": [
+    "add_orders"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.69,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r22",
+   "reply": "{\"actions\": [\"add_products\"]}",
+   "actions": [
+    "add_products"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.81,
+   "load_seconds": 0.0,
+   "tokens_in": 498,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r23",
+   "reply": "{\"actions\": [\"add_shop\"]}",
+   "actions": [
+    "add_shop"
+   ],
+   "problem": null,
+   "sure": 0.9935,
+   "seconds": 1.43,
+   "load_seconds": 0.0,
+   "tokens_in": 492,
+   "tokens_cached": 476,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r24",
+   "reply": "{\"actions\": [\"add_website\"]}",
+   "actions": [
+    "add_website"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.73,
+   "load_seconds": 0.0,
+   "tokens_in": 495,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r25",
+   "reply": "{\"actions\": [\"ask\"]}",
+   "actions": [
+    "ask"
+   ],
+   "problem": null,
+   "sure": 0.9733,
+   "seconds": 1.46,
+   "load_seconds": 0.0,
+   "tokens_in": 487,
+   "tokens_cached": 468,
+   "tokens_out": 8
+  },
+  {
+   "run": 1,
+   "id": "r26",
+   "reply": "{\"actions\": [\"add_website\"]}",
+   "actions": [
+    "add_website"
+   ],
+   "problem": null,
+   "sure": 0.0899,
+   "seconds": 1.55,
+   "load_seconds": 0.0,
+   "tokens_in": 483,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r27",
+   "reply": "{\"actions\": [\"add_customers\"]}",
+   "actions": [
+    "add_customers"
+   ],
+   "problem": null,
+   "sure": 0.9955,
+   "seconds": 1.76,
+   "load_seconds": 0.0,
+   "tokens_in": 490,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 1,
+   "id": "r28",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9997,
+   "seconds": 1.62,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 472,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r29",
+   "reply": "{\"actions\": [\"add_website\", \"add_shop\", \"add_bookings\", \"add_payments\"]}",
+   "actions": [
+    "add_website",
+    "add_shop",
+    "add_bookings",
+    "add_payments"
+   ],
+   "problem": null,
+   "sure": 0.0,
+   "seconds": 3.11,
+   "load_seconds": 0.0,
+   "tokens_in": 482,
+   "tokens_cached": 468,
+   "tokens_out": 22
+  },
+  {
+   "run": 1,
+   "id": "r30",
+   "reply": "{\"actions\": [\"ask\"]}",
+   "actions": [
+    "ask"
+   ],
+   "problem": null,
+   "sure": 0.9997,
+   "seconds": 1.46,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 8
+  },
+  {
+   "run": 1,
+   "id": "r31",
+   "reply": "{\"actions\": [\"remove_website\", \"remove_products\", \"remove_orders\", \"remove_shop\"]}",
+   "actions": [
+    "remove_website",
+    "remove_products",
+    "remove_orders",
+    "remove_shop"
+   ],
+   "problem": null,
+   "sure": 0.0,
+   "seconds": 3.35,
+   "load_seconds": 0.0,
+   "tokens_in": 499,
+   "tokens_cached": 468,
+   "tokens_out": 21
+  },
+  {
+   "run": 1,
+   "id": "r32",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.46,
+   "load_seconds": 0.0,
+   "tokens_in": 498,
+   "tokens_cached": 485,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r33",
+   "reply": "{\"actions\": [\"ask\"]}",
+   "actions": [
+    "ask"
+   ],
+   "problem": null,
+   "sure": 0.9687,
+   "seconds": 1.54,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 468,
+   "tokens_out": 8
+  },
+  {
+   "run": 1,
+   "id": "r34",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.76,
+   "load_seconds": 0.0,
+   "tokens_in": 498,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r35",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9995,
+   "seconds": 1.56,
+   "load_seconds": 0.0,
+   "tokens_in": 490,
+   "tokens_cached": 472,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r36",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.77,
+   "load_seconds": 0.0,
+   "tokens_in": 501,
+   "tokens_cached": 472,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r37",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.66,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r38",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.79,
+   "load_seconds": 0.0,
+   "tokens_in": 500,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r39",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.91,
+   "load_seconds": 0.0,
+   "tokens_in": 502,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 1,
+   "id": "r40",
+   "reply": "{\"actions\": [\"ask\"]}",
+   "actions": [
+    "ask"
+   ],
+   "problem": null,
+   "sure": 0.4226,
+   "seconds": 1.47,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 8
+  },
+  {
+   "run": 2,
+   "id": "r01",
+   "reply": "{\"actions\": [\"add_shop\"]}",
+   "actions": [
+    "add_shop"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.58,
+   "load_seconds": 0.0,
+   "tokens_in": 487,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r02",
+   "reply": "{\"actions\": [\"add_shop\"]}",
+   "actions": [
+    "add_shop"
+   ],
+   "problem": null,
+   "sure": 0.9997,
+   "seconds": 1.7,
+   "load_seconds": 0.0,
+   "tokens_in": 494,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r03",
+   "reply": "{\"actions\": [\"add_bookings\"]}",
+   "actions": [
+    "add_bookings"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.79,
+   "load_seconds": 0.0,
+   "tokens_in": 491,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 2,
+   "id": "r04",
+   "reply": "{\"actions\": [\"add_website\"]}",
+   "actions": [
+    "add_website"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.51,
+   "load_seconds": 0.0,
+   "tokens_in": 483,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r05",
+   "reply": "{\"actions\": [\"add_payments\"]}",
+   "actions": [
+    "add_payments"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.57,
+   "load_seconds": 0.0,
+   "tokens_in": 487,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r06",
+   "reply": "{\"actions\": [\"add_stock\"]}",
+   "actions": [
+    "add_stock"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.49,
+   "load_seconds": 0.0,
+   "tokens_in": 496,
+   "tokens_cached": 479,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r07",
+   "reply": "{\"actions\": [\"add_newsletter\"]}",
+   "actions": [
+    "add_newsletter"
+   ],
+   "problem": null,
+   "sure": 0.999,
+   "seconds": 1.55,
+   "load_seconds": 0.0,
+   "tokens_in": 496,
+   "tokens_cached": 480,
+   "tokens_out": 10
+  },
+  {
+   "run": 2,
+   "id": "r08",
+   "reply": "{\"actions\": [\"add_invoices\"]}",
+   "actions": [
+    "add_invoices"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.84,
+   "load_seconds": 0.0,
+   "tokens_in": 497,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 2,
+   "id": "r09",
+   "reply": "{\"actions\": [\"add_domain\"]}",
+   "actions": [
+    "add_domain"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.69,
+   "load_seconds": 0.0,
+   "tokens_in": 496,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r10",
+   "reply": "{\"actions\": [\"add_customers\"]}",
+   "actions": [
+    "add_customers"
+   ],
+   "problem": null,
+   "sure": 0.9997,
+   "seconds": 1.82,
+   "load_seconds": 0.0,
+   "tokens_in": 491,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 2,
+   "id": "r11",
+   "reply": "{\"actions\": [\"add_services\"]}",
+   "actions": [
+    "add_services"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.5,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 476,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r12",
+   "reply": "{\"actions\": [\"remove_newsletter\"]}",
+   "actions": [
+    "remove_newsletter"
+   ],
+   "problem": null,
+   "sure": 0.9994,
+   "seconds": 1.7,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 2,
+   "id": "r13",
+   "reply": "{\"actions\": [\"remove_bookings\"]}",
+   "actions": [
+    "remove_bookings"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.6,
+   "load_seconds": 0.0,
+   "tokens_in": 495,
+   "tokens_cached": 481,
+   "tokens_out": 10
+  },
+  {
+   "run": 2,
+   "id": "r14",
+   "reply": "{\"actions\": [\"add_invoices\"]}",
+   "actions": [
+    "add_invoices"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.45,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 481,
+   "tokens_out": 10
+  },
+  {
+   "run": 2,
+   "id": "r15",
+   "reply": "{\"actions\": [\"add_website\"]}",
+   "actions": [
+    "add_website"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.66,
+   "load_seconds": 0.0,
+   "tokens_in": 491,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r16",
+   "reply": "{\"actions\": [\"add_stock\"]}",
+   "actions": [
+    "add_stock"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.61,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r17",
+   "reply": "{\"actions\": [\"add_customers\"]}",
+   "actions": [
+    "add_customers"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.64,
+   "load_seconds": 0.0,
+   "tokens_in": 485,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 2,
+   "id": "r18",
+   "reply": "{\"actions\": [\"add_invoices\", \"add_newsletter\"]}",
+   "actions": [
+    "add_invoices",
+    "add_newsletter"
+   ],
+   "problem": null,
+   "sure": 0.9981,
+   "seconds": 2.37,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 15
+  },
+  {
+   "run": 2,
+   "id": "r19",
+   "reply": "{\"actions\": [\"remove_payments\", \"add_invoices\"]}",
+   "actions": [
+    "remove_payments",
+    "add_invoices"
+   ],
+   "problem": null,
+   "sure": 0.9985,
+   "seconds": 2.38,
+   "load_seconds": 0.0,
+   "tokens_in": 499,
+   "tokens_cached": 472,
+   "tokens_out": 14
+  },
+  {
+   "run": 2,
+   "id": "r20",
+   "reply": "{\"actions\": [\"add_website\", \"add_domain\"]}",
+   "actions": [
+    "add_website",
+    "add_domain"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 2.11,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 13
+  },
+  {
+   "run": 2,
+   "id": "r21",
+   "reply": "{\"actions\": [\"add_orders\"]}",
+   "actions": [
+    "add_orders"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.69,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r22",
+   "reply": "{\"actions\": [\"add_products\"]}",
+   "actions": [
+    "add_products"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.78,
+   "load_seconds": 0.0,
+   "tokens_in": 498,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r23",
+   "reply": "{\"actions\": [\"add_shop\"]}",
+   "actions": [
+    "add_shop"
+   ],
+   "problem": null,
+   "sure": 0.9935,
+   "seconds": 1.45,
+   "load_seconds": 0.0,
+   "tokens_in": 492,
+   "tokens_cached": 476,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r24",
+   "reply": "{\"actions\": [\"add_website\"]}",
+   "actions": [
+    "add_website"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.74,
+   "load_seconds": 0.0,
+   "tokens_in": 495,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r25",
+   "reply": "{\"actions\": [\"ask\"]}",
+   "actions": [
+    "ask"
+   ],
+   "problem": null,
+   "sure": 0.9733,
+   "seconds": 1.47,
+   "load_seconds": 0.0,
+   "tokens_in": 487,
+   "tokens_cached": 468,
+   "tokens_out": 8
+  },
+  {
+   "run": 2,
+   "id": "r26",
+   "reply": "{\"actions\": [\"add_website\"]}",
+   "actions": [
+    "add_website"
+   ],
+   "problem": null,
+   "sure": 0.0899,
+   "seconds": 1.53,
+   "load_seconds": 0.0,
+   "tokens_in": 483,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r27",
+   "reply": "{\"actions\": [\"add_customers\"]}",
+   "actions": [
+    "add_customers"
+   ],
+   "problem": null,
+   "sure": 0.9955,
+   "seconds": 1.79,
+   "load_seconds": 0.0,
+   "tokens_in": 490,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 2,
+   "id": "r28",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9997,
+   "seconds": 1.58,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 472,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r29",
+   "reply": "{\"actions\": [\"add_website\", \"add_shop\", \"add_bookings\", \"add_payments\"]}",
+   "actions": [
+    "add_website",
+    "add_shop",
+    "add_bookings",
+    "add_payments"
+   ],
+   "problem": null,
+   "sure": 0.0,
+   "seconds": 3.1,
+   "load_seconds": 0.0,
+   "tokens_in": 482,
+   "tokens_cached": 468,
+   "tokens_out": 22
+  },
+  {
+   "run": 2,
+   "id": "r30",
+   "reply": "{\"actions\": [\"ask\"]}",
+   "actions": [
+    "ask"
+   ],
+   "problem": null,
+   "sure": 0.9997,
+   "seconds": 1.44,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 8
+  },
+  {
+   "run": 2,
+   "id": "r31",
+   "reply": "{\"actions\": [\"remove_website\", \"remove_products\", \"remove_orders\", \"remove_shop\"]}",
+   "actions": [
+    "remove_website",
+    "remove_products",
+    "remove_orders",
+    "remove_shop"
+   ],
+   "problem": null,
+   "sure": 0.0,
+   "seconds": 3.34,
+   "load_seconds": 0.0,
+   "tokens_in": 499,
+   "tokens_cached": 468,
+   "tokens_out": 21
+  },
+  {
+   "run": 2,
+   "id": "r32",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.45,
+   "load_seconds": 0.0,
+   "tokens_in": 498,
+   "tokens_cached": 485,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r33",
+   "reply": "{\"actions\": [\"ask\"]}",
+   "actions": [
+    "ask"
+   ],
+   "problem": null,
+   "sure": 0.9687,
+   "seconds": 1.51,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 468,
+   "tokens_out": 8
+  },
+  {
+   "run": 2,
+   "id": "r34",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.78,
+   "load_seconds": 0.0,
+   "tokens_in": 498,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r35",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9995,
+   "seconds": 1.54,
+   "load_seconds": 0.0,
+   "tokens_in": 490,
+   "tokens_cached": 472,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r36",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.69,
+   "load_seconds": 0.0,
+   "tokens_in": 501,
+   "tokens_cached": 472,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r37",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.64,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r38",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.77,
+   "load_seconds": 0.0,
+   "tokens_in": 500,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r39",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.81,
+   "load_seconds": 0.0,
+   "tokens_in": 502,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 2,
+   "id": "r40",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.5772,
+   "seconds": 1.59,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r01",
+   "reply": "{\"actions\": [\"add_shop\"]}",
+   "actions": [
+    "add_shop"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.57,
+   "load_seconds": 0.0,
+   "tokens_in": 487,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r02",
+   "reply": "{\"actions\": [\"add_shop\"]}",
+   "actions": [
+    "add_shop"
+   ],
+   "problem": null,
+   "sure": 0.9997,
+   "seconds": 1.68,
+   "load_seconds": 0.0,
+   "tokens_in": 494,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r03",
+   "reply": "{\"actions\": [\"add_bookings\"]}",
+   "actions": [
+    "add_bookings"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.77,
+   "load_seconds": 0.0,
+   "tokens_in": 491,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 3,
+   "id": "r04",
+   "reply": "{\"actions\": [\"add_website\"]}",
+   "actions": [
+    "add_website"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.52,
+   "load_seconds": 0.0,
+   "tokens_in": 483,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r05",
+   "reply": "{\"actions\": [\"add_payments\"]}",
+   "actions": [
+    "add_payments"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.6,
+   "load_seconds": 0.0,
+   "tokens_in": 487,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r06",
+   "reply": "{\"actions\": [\"add_stock\"]}",
+   "actions": [
+    "add_stock"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.5,
+   "load_seconds": 0.0,
+   "tokens_in": 496,
+   "tokens_cached": 479,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r07",
+   "reply": "{\"actions\": [\"add_newsletter\"]}",
+   "actions": [
+    "add_newsletter"
+   ],
+   "problem": null,
+   "sure": 0.999,
+   "seconds": 1.56,
+   "load_seconds": 0.0,
+   "tokens_in": 496,
+   "tokens_cached": 480,
+   "tokens_out": 10
+  },
+  {
+   "run": 3,
+   "id": "r08",
+   "reply": "{\"actions\": [\"add_invoices\"]}",
+   "actions": [
+    "add_invoices"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.86,
+   "load_seconds": 0.0,
+   "tokens_in": 497,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 3,
+   "id": "r09",
+   "reply": "{\"actions\": [\"add_domain\"]}",
+   "actions": [
+    "add_domain"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.67,
+   "load_seconds": 0.0,
+   "tokens_in": 496,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r10",
+   "reply": "{\"actions\": [\"add_customers\"]}",
+   "actions": [
+    "add_customers"
+   ],
+   "problem": null,
+   "sure": 0.9997,
+   "seconds": 1.78,
+   "load_seconds": 0.0,
+   "tokens_in": 491,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 3,
+   "id": "r11",
+   "reply": "{\"actions\": [\"add_services\"]}",
+   "actions": [
+    "add_services"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.48,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 476,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r12",
+   "reply": "{\"actions\": [\"remove_newsletter\"]}",
+   "actions": [
+    "remove_newsletter"
+   ],
+   "problem": null,
+   "sure": 0.9994,
+   "seconds": 1.7,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 3,
+   "id": "r13",
+   "reply": "{\"actions\": [\"remove_bookings\"]}",
+   "actions": [
+    "remove_bookings"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.58,
+   "load_seconds": 0.0,
+   "tokens_in": 495,
+   "tokens_cached": 481,
+   "tokens_out": 10
+  },
+  {
+   "run": 3,
+   "id": "r14",
+   "reply": "{\"actions\": [\"add_invoices\"]}",
+   "actions": [
+    "add_invoices"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.45,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 481,
+   "tokens_out": 10
+  },
+  {
+   "run": 3,
+   "id": "r15",
+   "reply": "{\"actions\": [\"add_website\"]}",
+   "actions": [
+    "add_website"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.66,
+   "load_seconds": 0.0,
+   "tokens_in": 491,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r16",
+   "reply": "{\"actions\": [\"add_stock\"]}",
+   "actions": [
+    "add_stock"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.6,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r17",
+   "reply": "{\"actions\": [\"add_customers\"]}",
+   "actions": [
+    "add_customers"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.61,
+   "load_seconds": 0.0,
+   "tokens_in": 485,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 3,
+   "id": "r18",
+   "reply": "{\"actions\": [\"add_invoices\", \"add_newsletter\"]}",
+   "actions": [
+    "add_invoices",
+    "add_newsletter"
+   ],
+   "problem": null,
+   "sure": 0.9981,
+   "seconds": 2.34,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 15
+  },
+  {
+   "run": 3,
+   "id": "r19",
+   "reply": "{\"actions\": [\"remove_payments\", \"add_invoices\"]}",
+   "actions": [
+    "remove_payments",
+    "add_invoices"
+   ],
+   "problem": null,
+   "sure": 0.9985,
+   "seconds": 2.38,
+   "load_seconds": 0.0,
+   "tokens_in": 499,
+   "tokens_cached": 472,
+   "tokens_out": 14
+  },
+  {
+   "run": 3,
+   "id": "r20",
+   "reply": "{\"actions\": [\"add_website\", \"add_domain\"]}",
+   "actions": [
+    "add_website",
+    "add_domain"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 2.1,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 13
+  },
+  {
+   "run": 3,
+   "id": "r21",
+   "reply": "{\"actions\": [\"add_orders\"]}",
+   "actions": [
+    "add_orders"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.69,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r22",
+   "reply": "{\"actions\": [\"add_products\"]}",
+   "actions": [
+    "add_products"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.8,
+   "load_seconds": 0.0,
+   "tokens_in": 498,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r23",
+   "reply": "{\"actions\": [\"add_shop\"]}",
+   "actions": [
+    "add_shop"
+   ],
+   "problem": null,
+   "sure": 0.9935,
+   "seconds": 1.46,
+   "load_seconds": 0.0,
+   "tokens_in": 492,
+   "tokens_cached": 476,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r24",
+   "reply": "{\"actions\": [\"add_website\"]}",
+   "actions": [
+    "add_website"
+   ],
+   "problem": null,
+   "sure": 1.0,
+   "seconds": 1.75,
+   "load_seconds": 0.0,
+   "tokens_in": 495,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r25",
+   "reply": "{\"actions\": [\"ask\"]}",
+   "actions": [
+    "ask"
+   ],
+   "problem": null,
+   "sure": 0.9733,
+   "seconds": 1.48,
+   "load_seconds": 0.0,
+   "tokens_in": 487,
+   "tokens_cached": 468,
+   "tokens_out": 8
+  },
+  {
+   "run": 3,
+   "id": "r26",
+   "reply": "{\"actions\": [\"add_website\"]}",
+   "actions": [
+    "add_website"
+   ],
+   "problem": null,
+   "sure": 0.0899,
+   "seconds": 1.53,
+   "load_seconds": 0.0,
+   "tokens_in": 483,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r27",
+   "reply": "{\"actions\": [\"add_customers\"]}",
+   "actions": [
+    "add_customers"
+   ],
+   "problem": null,
+   "sure": 0.9955,
+   "seconds": 1.81,
+   "load_seconds": 0.0,
+   "tokens_in": 490,
+   "tokens_cached": 468,
+   "tokens_out": 10
+  },
+  {
+   "run": 3,
+   "id": "r28",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9997,
+   "seconds": 1.59,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 472,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r29",
+   "reply": "{\"actions\": [\"add_website\", \"add_shop\", \"add_bookings\", \"add_payments\"]}",
+   "actions": [
+    "add_website",
+    "add_shop",
+    "add_bookings",
+    "add_payments"
+   ],
+   "problem": null,
+   "sure": 0.0,
+   "seconds": 3.13,
+   "load_seconds": 0.0,
+   "tokens_in": 482,
+   "tokens_cached": 468,
+   "tokens_out": 22
+  },
+  {
+   "run": 3,
+   "id": "r30",
+   "reply": "{\"actions\": [\"ask\"]}",
+   "actions": [
+    "ask"
+   ],
+   "problem": null,
+   "sure": 0.9997,
+   "seconds": 1.46,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 8
+  },
+  {
+   "run": 3,
+   "id": "r31",
+   "reply": "{\"actions\": [\"remove_website\", \"remove_products\", \"remove_orders\", \"remove_shop\"]}",
+   "actions": [
+    "remove_website",
+    "remove_products",
+    "remove_orders",
+    "remove_shop"
+   ],
+   "problem": null,
+   "sure": 0.0,
+   "seconds": 3.41,
+   "load_seconds": 0.0,
+   "tokens_in": 499,
+   "tokens_cached": 468,
+   "tokens_out": 21
+  },
+  {
+   "run": 3,
+   "id": "r32",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.45,
+   "load_seconds": 0.0,
+   "tokens_in": 498,
+   "tokens_cached": 485,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r33",
+   "reply": "{\"actions\": [\"ask\"]}",
+   "actions": [
+    "ask"
+   ],
+   "problem": null,
+   "sure": 0.9687,
+   "seconds": 1.54,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 468,
+   "tokens_out": 8
+  },
+  {
+   "run": 3,
+   "id": "r34",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9998,
+   "seconds": 1.8,
+   "load_seconds": 0.0,
+   "tokens_in": 498,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r35",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9995,
+   "seconds": 1.54,
+   "load_seconds": 0.0,
+   "tokens_in": 490,
+   "tokens_cached": 472,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r36",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.77,
+   "load_seconds": 0.0,
+   "tokens_in": 501,
+   "tokens_cached": 472,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r37",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.68,
+   "load_seconds": 0.0,
+   "tokens_in": 493,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r38",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.78,
+   "load_seconds": 0.0,
+   "tokens_in": 500,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r39",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.9999,
+   "seconds": 1.9,
+   "load_seconds": 0.0,
+   "tokens_in": 502,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  },
+  {
+   "run": 3,
+   "id": "r40",
+   "reply": "{\"actions\": [\"hand_over\"]}",
+   "actions": [
+    "hand_over"
+   ],
+   "problem": null,
+   "sure": 0.5772,
+   "seconds": 1.61,
+   "load_seconds": 0.0,
+   "tokens_in": 489,
+   "tokens_cached": 468,
+   "tokens_out": 9
+  }
+ ]
+}

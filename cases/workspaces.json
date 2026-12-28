@@ -1,0 +1,7 @@
+{
+  "new": [],
+  "bakery": ["website", "products", "customers"],
+  "barber": ["services", "customers"],
+  "salon": ["services", "customers", "bookings", "newsletter"],
+  "store": ["website", "products", "orders", "shop", "customers", "payments"]
+}

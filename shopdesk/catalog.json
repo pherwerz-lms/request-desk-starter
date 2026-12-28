@@ -1,0 +1,14 @@
+{
+  "website": {"for": "a public web page about the business: who, where, opening hours", "needs": []},
+  "domain": {"for": "the business's own web address, such as adasbakery.com", "needs": ["website"]},
+  "products": {"for": "a list of goods with prices", "needs": []},
+  "services": {"for": "a list of services with prices, such as haircuts or repairs", "needs": []},
+  "stock": {"for": "counting how many of each product are left, with a warning when few are left", "needs": ["products"]},
+  "orders": {"for": "writing down and following what customers ordered", "needs": [["products", "services"]]},
+  "shop": {"for": "an online store: customers buy on the website", "needs": ["website", "orders"]},
+  "bookings": {"for": "customers choose a day and time for a service", "needs": ["services"]},
+  "payments": {"for": "customers pay by card online", "needs": ["orders"]},
+  "customers": {"for": "a list of customers with names and phone numbers", "needs": []},
+  "invoices": {"for": "sending a customer a bill to pay later", "needs": ["customers"]},
+  "newsletter": {"for": "sending news by email to all customers", "needs": ["customers"]}
+}

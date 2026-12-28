@@ -1,0 +1,368 @@
+{
+ "model": "tev1:0.8b-q8_0",
+ "digest": "abc31fdb0bf52506cc47091145ac19c4cfb509b73a6841789324f9e32200c099",
+ "server": "0.40.26",
+ "date": "2026-12-28",
+ "replies": [
+  {
+   "run": 1,
+   "id": "r01",
+   "actions": [
+    "add_shop"
+   ],
+   "sure": 0.8815,
+   "seconds": 3.87
+  },
+  {
+   "run": 1,
+   "id": "r02",
+   "actions": [
+    "add_shop"
+   ],
+   "sure": 0.9447,
+   "seconds": 4.38
+  },
+  {
+   "run": 1,
+   "id": "r03",
+   "actions": [
+    "add_bookings"
+   ],
+   "sure": 0.99,
+   "seconds": 4.55
+  },
+  {
+   "run": 1,
+   "id": "r04",
+   "actions": [
+    "add_website"
+   ],
+   "sure": 0.7251,
+   "seconds": 4.3
+  },
+  {
+   "run": 1,
+   "id": "r05",
+   "actions": [
+    "add_payments"
+   ],
+   "sure": 0.8936,
+   "seconds": 4.48
+  },
+  {
+   "run": 1,
+   "id": "r06",
+   "actions": [
+    "add_stock"
+   ],
+   "sure": 0.8246,
+   "seconds": 4.52
+  },
+  {
+   "run": 1,
+   "id": "r07",
+   "actions": [
+    "add_newsletter"
+   ],
+   "sure": 0.9327,
+   "seconds": 4.66
+  },
+  {
+   "run": 1,
+   "id": "r08",
+   "actions": [
+    "add_invoices"
+   ],
+   "sure": 0.7936,
+   "seconds": 4.88
+  },
+  {
+   "run": 1,
+   "id": "r09",
+   "actions": [
+    "add_domain"
+   ],
+   "sure": 0.9899,
+   "seconds": 4.9
+  },
+  {
+   "run": 1,
+   "id": "r10",
+   "actions": [
+    "add_customers"
+   ],
+   "sure": 0.7555,
+   "seconds": 4.79
+  },
+  {
+   "run": 1,
+   "id": "r11",
+   "actions": [
+    "add_services"
+   ],
+   "sure": 0.9979,
+   "seconds": 4.88
+  },
+  {
+   "run": 1,
+   "id": "r12",
+   "actions": [
+    "remove_newsletter"
+   ],
+   "sure": 0.947,
+   "seconds": 4.77
+  },
+  {
+   "run": 1,
+   "id": "r13",
+   "actions": [
+    "remove_bookings"
+   ],
+   "sure": 0.6061,
+   "seconds": 4.93
+  },
+  {
+   "run": 1,
+   "id": "r14",
+   "actions": [
+    "add_bookings"
+   ],
+   "sure": 0.3287,
+   "seconds": 4.76
+  },
+  {
+   "run": 1,
+   "id": "r15",
+   "actions": [
+    "add_website"
+   ],
+   "sure": 0.4838,
+   "seconds": 4.9
+  },
+  {
+   "run": 1,
+   "id": "r16",
+   "actions": [
+    "add_stock"
+   ],
+   "sure": 0.9581,
+   "seconds": 4.76
+  },
+  {
+   "run": 1,
+   "id": "r17",
+   "actions": [
+    "ask"
+   ],
+   "sure": 0.496,
+   "seconds": 4.79
+  },
+  {
+   "run": 1,
+   "id": "r18",
+   "actions": [
+    "add_newsletter"
+   ],
+   "sure": 0.8743,
+   "seconds": 4.78
+  },
+  {
+   "run": 1,
+   "id": "r19",
+   "actions": [
+    "remove_invoices"
+   ],
+   "sure": 0.3898,
+   "seconds": 5.0
+  },
+  {
+   "run": 1,
+   "id": "r20",
+   "actions": [
+    "add_domain"
+   ],
+   "sure": 0.9491,
+   "seconds": 4.9
+  },
+  {
+   "run": 1,
+   "id": "r21",
+   "actions": [
+    "add_orders"
+   ],
+   "sure": 0.8939,
+   "seconds": 4.97
+  },
+  {
+   "run": 1,
+   "id": "r22",
+   "actions": [
+    "add_products"
+   ],
+   "sure": 0.9663,
+   "seconds": 4.88
+  },
+  {
+   "run": 1,
+   "id": "r23",
+   "actions": [
+    "add_shop"
+   ],
+   "sure": 0.9796,
+   "seconds": 4.88
+  },
+  {
+   "run": 1,
+   "id": "r24",
+   "actions": [
+    "add_website"
+   ],
+   "sure": 0.8437,
+   "seconds": 4.93
+  },
+  {
+   "run": 1,
+   "id": "r25",
+   "actions": [
+    "add_website"
+   ],
+   "sure": 0.6176,
+   "seconds": 5.01
+  },
+  {
+   "run": 1,
+   "id": "r26",
+   "actions": [
+    "add_website"
+   ],
+   "sure": 0.4011,
+   "seconds": 4.85
+  },
+  {
+   "run": 1,
+   "id": "r27",
+   "actions": [
+    "add_shop"
+   ],
+   "sure": 0.7549,
+   "seconds": 4.9
+  },
+  {
+   "run": 1,
+   "id": "r28",
+   "actions": [
+    "remove_website"
+   ],
+   "sure": 0.7622,
+   "seconds": 4.94
+  },
+  {
+   "run": 1,
+   "id": "r29",
+   "actions": [
+    "add_website"
+   ],
+   "sure": 0.3914,
+   "seconds": 4.77
+  },
+  {
+   "run": 1,
+   "id": "r30",
+   "actions": [
+    "add_services"
+   ],
+   "sure": 0.3372,
+   "seconds": 4.92
+  },
+  {
+   "run": 1,
+   "id": "r31",
+   "actions": [
+    "remove_website"
+   ],
+   "sure": 0.5755,
+   "seconds": 7.92
+  },
+  {
+   "run": 1,
+   "id": "r32",
+   "actions": [
+    "ask"
+   ],
+   "sure": 0.4555,
+   "seconds": 4.96
+  },
+  {
+   "run": 1,
+   "id": "r33",
+   "actions": [
+    "add_payments"
+   ],
+   "sure": 0.3911,
+   "seconds": 4.88
+  },
+  {
+   "run": 1,
+   "id": "r34",
+   "actions": [
+    "ask"
+   ],
+   "sure": 0.5887,
+   "seconds": 4.98
+  },
+  {
+   "run": 1,
+   "id": "r35",
+   "actions": [
+    "add_website"
+   ],
+   "sure": 0.441,
+   "seconds": 4.93
+  },
+  {
+   "run": 1,
+   "id": "r36",
+   "actions": [
+    "ask"
+   ],
+   "sure": 0.6631,
+   "seconds": 5.03
+  },
+  {
+   "run": 1,
+   "id": "r37",
+   "actions": [
+    "add_website"
+   ],
+   "sure": 0.3524,
+   "seconds": 4.88
+  },
+  {
+   "run": 1,
+   "id": "r38",
+   "actions": [
+    "add_customers"
+   ],
+   "sure": 0.7437,
+   "seconds": 4.95
+  },
+  {
+   "run": 1,
+   "id": "r39",
+   "actions": [
+    "ask"
+   ],
+   "sure": 0.3544,
+   "seconds": 4.95
+  },
+  {
+   "run": 1,
+   "id": "r40",
+   "actions": [
+    "ask"
+   ],
+   "sure": 0.5719,
+   "seconds": 4.99
+  }
+ ]
+}
